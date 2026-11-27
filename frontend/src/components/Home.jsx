@@ -162,7 +162,7 @@ const Home = ({ isLoggedIn, onLogout }) => {
                 </button>
               )}
 
-              <Link to="/how-it-works" className="px-6 py-3 rounded-full btn-ghost">How it works</Link>
+              <a href="#how-it-works" className="px-6 py-3 rounded-full btn-ghost">How it works</a>
 
               {/* CHAT BUTTON ADDED */}
               <button
@@ -221,6 +221,16 @@ const Home = ({ isLoggedIn, onLogout }) => {
           <FeatureCard emoji={'🤝'} title={'Connect & Collaborate'} text={'Find people who want to learn the same skills; form study pairs and groups.'} />
           <FeatureCard emoji={'📚'} title={'Short & Focused'} text={'Lessons that respect your time: focused, practical, and project-driven.'} />
           <FeatureCard emoji={'⚙️'} title={'Tools & Templates'} text={'Ready-made templates for sessions, feedback forms, and learning tracks.'} />
+        </div>
+      </section>
+
+      <section id="how-it-works" className="container mx-auto px-6 mt-20 scroll-mt-8">
+        <h2 className="text-3xl font-bold">How SkillExchange works</h2>
+        <p className="mt-2 feature-sub max-w-2xl">Share what you know, find the right learning partner, and grow together.</p>
+        <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <FeatureCard emoji={'👤'} title={'1. Create your profile'} text={'Add the skills you can teach and the ones you want to learn.'} />
+          <FeatureCard emoji={'🔎'} title={'2. Find your match'} text={'Browse people with complementary skills and send a connection request.'} />
+          <FeatureCard emoji={'🚀'} title={'3. Learn together'} text={'Connect with your peers, exchange feedback, and make progress through focused sessions.'} />
         </div>
       </section>
 

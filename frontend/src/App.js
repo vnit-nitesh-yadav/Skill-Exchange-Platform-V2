@@ -49,7 +49,7 @@ const App = () => {
         <Route path="/request" element={guard(<PendingRequests currentUserId={currentUserId} />)} />
         <Route path="/chat" element={guard(<Messages currentUserId={currentUserId} />)} />
         <Route path="/chat/:userId" element={guard(<Messages currentUserId={currentUserId} />)} />
-        {/* the UI links to a few pages that don't exist yet (/how-it-works, /tutorials, /schedule) */}
+        {/* the UI links to a few pages that don't exist yet (/tutorials, /schedule) */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
       {isLoggedIn && <ChatbotWidget />}

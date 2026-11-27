@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test && npm --prefix frontend test -- --watchAll=false"
+  },
   "dependencies": {
     "core-js-pure": "^3.50.0",
     "nodemon": "^3.1.11"
