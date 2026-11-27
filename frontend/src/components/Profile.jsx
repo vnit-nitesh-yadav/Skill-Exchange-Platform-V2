@@ -98,7 +98,7 @@ const Profile = ({ onLogout }) => {
     };
 
     fetchUser();
-  }, []);
+  }, [navigate]);
 
   const handleLogout = () => {
     clearSession();
