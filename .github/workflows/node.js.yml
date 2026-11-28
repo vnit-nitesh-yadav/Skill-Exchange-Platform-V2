@@ -25,16 +25,12 @@ jobs:
         node-version: ${{ matrix.node-version }}
         cache: 'npm'
         cache-dependency-path: |
+          package-lock.json
           backend/package-lock.json
           frontend/package-lock.json
 
-    # Remove the root `npm ci` line below if you don't have a root package-lock.json
     - name: Install root dependencies
-<<<<<<< HEAD
-      run: npm ci --if-present || true
-=======
       run: npm ci
->>>>>>> 0db54d2 (Update CI workflow and regenerate frontend package-lock.json)
 
     - name: Install and test backend
       run: |
